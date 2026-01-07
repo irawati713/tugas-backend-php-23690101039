@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Tentang Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <h1>Tentang saya</h1>
+        <p>Irawati, Mahasiswa Tekpen, Orang Mare</p>
+    </header>
+    <nav aria-label="Nagasi utama">
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Profil</a></li>
+            <li><a href="#">Sosmed</a></li>
+        </ul>
+    </nav>
+    <main>
+        <article>
+            <header>
+                <h2>Profil</h2>
+                <p>Hay saya ira, anak prodi tekpen, suka berolahraga, explore dan rebahan</p>
+            </header>
+
+            <p>saya sangat tertarik dengan teknologi</p>
+            <figure>
+                <img src="bulpon.jpg" alt="foto terbaik">
+                <figcaption>foto yang sangat keren bukan karna siapa tapi karna dimana</figcaption>
+            </figure>
+            <footer>
+                <p>Tags: <a href="#">fotografi</a></p>
+            </footer>
+        </article>
+        <article>
+            <header>
+                <h2>explore</h2>
+                <p>oleh irawati</p>
+            </header>
+
+                 <P>menjelajah alam akan membuatmu merasa tenang. mendaki adalah salah satu cara untuk menyembuhkan hati dengan menyiksa kaki</P>
+
+                    <figure>
+                        <img src="foto ku.jpg" alt="sedang mencari rasa nyaman">
+                        <figcaption>pos 4 bulu ponre</figcaption>
+                        <footer>
+                            <p>tags: <a href="#">bulu</a>, <a href="#">ponre</a></p>
+                        </footer>
+                    </figure>
+                    <button id="btn">lihat waktu</button>
+                    <p id="timeDisplay">-</p>
+        </article>
+
+        <article>
+            <header>
+                <h2>potret lpkmb</h2>
+                <p>oleh irawati</p>
+            </header>
+
+                 <P></P>
+
+                    <figure>
+                        <img src="k.lpkm.jpg" alt="buang muka">
+                        <figcaption>tanjung pallette</figcaption>
+                        <footer>
+                            <p>tags: <a href="#">tanjung</a>, <a href="#">pallette</a></p>
+                        </footer>
+                    </figure>
+                </article>
+
+    </main>
+    <section class="gallery">
+        <h2>potret kesukaan</h2>
+            <div class="Grid-container">
+                <div class="item">olahraga</div>
+                <div class="item">explore</div>
+                <div class="item">kuliner</div>
+                <div class="item">mencintai seseorang</div>
+            </div>
+    </section>
+    <aside>
+        <h3>Sosial Media dan Universitas</h3>
+        <ul>
+            <li>https://www.instagram.com/irawatiiii_ir?igsh=MTVpMG1veXQ3bnp2eg==</li>
+            <li>UNIVERSITAS MUHAMMADIYAH BONE</li>
+        </ul>
+    </aside>
+    <footer>
+        <P>&copy; irawati_25 okt 2025</P>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
